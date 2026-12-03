@@ -5,7 +5,6 @@ const GITHUB_USERNAME = 'syo-go5530';
 
 // リポジトリを追加する場合はここに追記してください
 const REPOSITORIES = [
-  { repo: 'my-portfolio' },
   { repo: 'nginx-docker-portfolio' },
   { repo: 'aws-vpc-ec2-ssh' },
   { repo: 'monitoring-portfolio' },
